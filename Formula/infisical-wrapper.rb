@@ -1,8 +1,8 @@
 class InfisicalWrapper < Formula
   desc "Infisical CLI wrapper with stdin/prompted secret values and better completions"
   homepage "https://github.com/EvanDurfee/infisical-wrapper"
-  url "https://github.com/EvanDurfee/infisical-wrapper/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "6780b73dd415b1c628f9dd51d3270a29d4c4f9b0481349cd2a259c927470d429"
+  url "https://github.com/EvanDurfee/infisical-wrapper/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "7a22b873560f654ef09cc6f226b1ea1e7eec0461251cd3b1acb1124272773c7f"
   license "MPL-2.0"
   head "https://github.com/EvanDurfee/infisical-wrapper.git", branch: "master"
 
